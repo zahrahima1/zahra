@@ -1,0 +1,140 @@
+{
+  "admins": [
+    {
+      "id": "ADM001",
+      "username": "admin",
+      "name": "Administrator Utama",
+      "password": "AdminHotel#123",
+      "role": "admin",
+      "active": true
+    },
+    {
+      "id": "ADM002",
+      "username": "admin2",
+      "name": "Administrator 2",
+      "password": "Admin2Hotel#123",
+      "role": "admin",
+      "active": true
+    }
+  ],
+  "guests": [],
+  "rooms": [
+    {
+      "id": "ROOM-101",
+      "number": "101",
+      "type": "Standard",
+      "status": "aktif",
+      "facilities": [
+        "AC",
+        "TV",
+        "Wi-Fi gratis"
+      ]
+    },
+    {
+      "id": "ROOM-102",
+      "number": "102",
+      "type": "Standard",
+      "status": "aktif",
+      "facilities": [
+        "AC",
+        "TV",
+        "Wi-Fi gratis"
+      ]
+    },
+    {
+      "id": "ROOM-103",
+      "number": "103",
+      "type": "Standard",
+      "status": "aktif",
+      "facilities": [
+        "AC",
+        "TV",
+        "Wi-Fi gratis"
+      ]
+    },
+    {
+      "id": "ROOM-104",
+      "number": "104",
+      "type": "Standard",
+      "status": "aktif",
+      "facilities": [
+        "AC",
+        "TV",
+        "Wi-Fi gratis"
+      ]
+    },
+    {
+      "id": "ROOM-105",
+      "number": "105",
+      "type": "Standard",
+      "status": "aktif",
+      "facilities": [
+        "AC",
+        "TV",
+        "Wi-Fi gratis"
+      ]
+    },
+    {
+      "id": "ROOM-106",
+      "number": "106",
+      "type": "Deluxe",
+      "status": "aktif",
+      "facilities": [
+        "AC",
+        "TV",
+        "Wi-Fi gratis"
+      ]
+    },
+    {
+      "id": "ROOM-107",
+      "number": "107",
+      "type": "Deluxe",
+      "status": "aktif",
+      "facilities": [
+        "AC",
+        "TV",
+        "Wi-Fi gratis"
+      ]
+    },
+    {
+      "id": "ROOM-108",
+      "number": "108",
+      "type": "Deluxe",
+      "status": "aktif",
+      "facilities": [
+        "AC",
+        "TV",
+        "Wi-Fi gratis"
+      ]
+    },
+    {
+      "id": "ROOM-109",
+      "number": "109",
+      "type": "Suite",
+      "status": "aktif",
+      "facilities": [
+        "AC",
+        "TV",
+        "Wi-Fi gratis"
+      ]
+    },
+    {
+      "id": "ROOM-110",
+      "number": "110",
+      "type": "Suite",
+      "status": "aktif",
+      "facilities": [
+        "AC",
+        "TV",
+        "Wi-Fi gratis"
+      ]
+    }
+  ],
+  "reservations": [],
+  "payments": [],
+  "refunds": [],
+  "activity_logs": [],
+  "schema_version": 3,
+  "password_policy": "Semua password disimpan sebagai teks biasa (plaintext), tanpa hash.",
+  "code_policy": "Kode booking dan pembayaran menggunakan 4 karakter unik."
+}
