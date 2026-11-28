@@ -1,4 +1,4 @@
-**Sistem Reservasi Kamar Hotel**
+## Sistem Reservasi Kamar Hotel
 
 Project Akhir Mata Kuliah **Algoritma dan Pemrograman (ALPRO - A)**.  
 Aplikasi berbasis bahasa pemrograman Python untuk mengelola proses pemesanan, ketersediaan, dan data reservasi kamar hotel.
